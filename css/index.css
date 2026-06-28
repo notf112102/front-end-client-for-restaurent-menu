@@ -29,7 +29,7 @@ header{
     background-color: var(--dark-color);
     position: relative;
 }
-header .icon{
+header .cart-icon{
     position: absolute;
     top: 30%; 
     right: 10px; 
@@ -45,8 +45,15 @@ header .icon{
     cursor: pointer;
     z-index: 2;
 }
-header .icon.active{
+header .cart-icon.active{
     background-color: var(--red-color);
+}
+header .cart-icon span{
+    color: white;
+    position: absolute;
+    top: -5px;
+    left: -10px;
+    font-size: 20px;
 }
 header h1{
     padding: 0; 
@@ -59,6 +66,7 @@ header h1{
 header .content{
     display: flex;
     width: 300px;
+    overflow-x: scroll;
     margin-right: auto;
     justify-content: space-between;
     align-items: center;
@@ -94,6 +102,7 @@ header .content .box h3{
     margin-right: auto;
     align-items: center;
     justify-content: space-between;
+    overflow-x: scroll;
 }
 .menu .content .box{
     background-color: var(--yellow-color);
